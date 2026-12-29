@@ -1,0 +1,1 @@
+Open index.html in a browser. All navigation uses real separate HTML pages. Existing homepage content retained, navigation expanded. No API calls, login changes, new paid services or production deployment. Live app links point to the existing Sapnyra beta. The model and product descriptions are conditional on availability. Corporate registration is not represented as complete.

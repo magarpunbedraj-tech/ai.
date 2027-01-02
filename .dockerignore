@@ -3,3 +3,4 @@
 !.dockerignore
 !*.html
 !style.css
+!legacy.css

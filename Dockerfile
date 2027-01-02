@@ -1,7 +1,7 @@
 FROM nginx:stable-alpine
 ENV PORT=10000
 ENV NGINX_ENVSUBST_FILTER=^PORT$
-COPY *.html style.css /usr/share/nginx/html/
+COPY *.html *.css /usr/share/nginx/html/
 RUN mkdir -p /etc/nginx/templates && printf '%s\n' \
     'server {' \
     '  listen 0.0.0.0:${PORT};' \
